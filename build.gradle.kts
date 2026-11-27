@@ -11,7 +11,7 @@ repositories {
 
 dependencies {
     implementation(libs.guava)
-    compileOnly("io.papermc.paper:paper-api:26.1.2.build.63-stable")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.263-stable")
 }
 
 java {
